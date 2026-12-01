@@ -36,6 +36,7 @@ import SyllabusInfoModal from './components/SyllabusInfoModal';
 import AuroraBackground from './components/AuroraBackground';
 import SocialDock from './components/SocialDock';
 import ContactDock from './components/ContactDock';
+import ProgramEndedPopup from './components/ProgramEndedPopup';
 
 const STORAGE_KEY_LEADERBOARD = 'gcsl_persisted_leaderboard_v1';
 const STORAGE_KEY_LAST_SYNCED = 'gcsl_persisted_last_synced_v1';
@@ -1073,6 +1074,9 @@ export default function App() {
           />
         )}
       </AnimatePresence>
+
+      {/* Program Concluded Announcement Pop-up */}
+      <ProgramEndedPopup />
       </div>
     </div>
   );
